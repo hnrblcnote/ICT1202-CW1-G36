@@ -1,0 +1,2 @@
+[NAKIDDEMBUKA FLAVIA -VU-BBC-2607-1010-DAY.] - Flowchart Designer
+I designed the flowchart for the whole program using the correct flowchart symbols. I showed the start and end, input and output, processes, and decision diamonds for validation and the client's rules, and I made sure the flowchart matched the pseudocode and the final code.
