@@ -1,16 +1,8 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-/*
-    BOOKING AND REFUND PROCESSING SYSTEM
-    Case 36 - Version F
-    Event and Venue Hire
-*/
-
 int main()
 {
-    // STEP 1: Display program information
-
     printf("============================================\n");
     printf("     BOOKING AND REFUND PROCESSING SYSTEM\n");
     printf("============================================\n");
@@ -19,7 +11,6 @@ int main()
     printf("Group: 36\n");
     printf("--------------------------------------------\n");
 
-    // STEP 2: Declare constants
 
     const double DEPOSIT_RATE = 0.30;
 
@@ -34,7 +25,6 @@ int main()
     const int REFUND_75 = 75;
     const int REFUND_100 = 100;
 
-    // STEP 3: Declare variables
 
     int booking_value;
     int days_before_event;
@@ -45,8 +35,6 @@ int main()
 
     int refund_percentage;
 
-    // STEP 4: Input booking value
-
     printf("\nEnter Booking Value (UGX): ");
 
     if (scanf("%d", &booking_value) != 1)
@@ -54,8 +42,6 @@ int main()
         printf("ERROR: Booking value must be a whole number.\n");
         return 1;
     }
-
-    // STEP 5: Validate booking value
 
     if (booking_value < MIN_BOOKING ||
         booking_value > MAX_BOOKING)
@@ -67,8 +53,6 @@ int main()
         return 1;
     }
 
-    // STEP 6: Input days before event
-
     printf("Enter Days Before Event: ");
 
     if (scanf("%d", &days_before_event) != 1)
@@ -77,7 +61,6 @@ int main()
         return 1;
     }
 
-    // STEP 7: Validate days
 
     if (days_before_event < MIN_DAYS ||
         days_before_event > MAX_DAYS)
@@ -88,11 +71,8 @@ int main()
         return 1;
     }
 
-    // STEP 8: Calculate deposit
-
     deposit = booking_value * DEPOSIT_RATE;
 
-    // STEP 9: Determine refund percentage
 
     if (days_before_event <= 6)
     {
@@ -114,15 +94,12 @@ int main()
         refund_percentage = REFUND_100;
     }
 
-    // STEP 10: Calculate refund amount
 
     refund_amount = deposit * refund_percentage / 100.0;
 
-    // STEP 11: Calculate amount kept by company
 
     amount_kept = deposit - refund_amount;
 
-    // STEP 12: Display cancellation receipt
 
     printf("\n");
     printf("============================================\n");
@@ -149,7 +126,6 @@ int main()
 
     printf("============================================\n");
 
-    // STEP 13: Summary
 
     printf("\nCancellation processed successfully.\n");
 
