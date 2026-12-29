@@ -1,10 +1,10 @@
 CONTRIBUTION STATEMENT
 
-Name: [Your Full Name]
-Registration Number: [Your Reg No]
+Name: [MWEBAZA DERRICK BRIGHTON]
+Registration Number: [VU-DIT-2607-2486-DAY]
 Group: 36
 Case: 36, Version F
-Role: Group Leader / Administrator [Mwebaza Derrick Brighton].
+Role: Group Leader / Administrator
 
 My Contributions:
 1. Created the GitHub repository ICT1202-CW1-G36 and set it to Public.
@@ -21,4 +21,4 @@ Files I Pushed:
 - src/README.txt
 - tests/README.txt
 - contributions/README.txt
-- contributions/CONTRIBUTION_[YourName].txt
+- contributions/CONTRIBUTION_[Mwebaza Derrick Brighton].txt
