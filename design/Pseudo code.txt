@@ -1,0 +1,99 @@
+PROGRAM: EVENT AND VENUE HIRE – DEPOSIT AND CANCELLATION REFUND CALCULATOR
+
+=============================================
+
+PSEUDOCODE
+
+START
+
+    OUTPUT "=========================================="
+    OUTPUT "       EVENT AND VENUE HIRE SYSTEM"
+    OUTPUT "       Client: Small Events Company"
+    OUTPUT "       Group Number: 36"
+    OUTPUT "       Case 36, Version F"
+    OUTPUT "=========================================="
+
+    CONSTANT MIN_BOOKING_VALUE = 100000
+    CONSTANT MAX_BOOKING_VALUE = 20000000
+    CONSTANT DEPOSIT_RATE = 30
+    CONSTANT MIN_DAYS = 0
+    CONSTANT MAX_DAYS = 365
+
+    CONSTANT NO_REFUND_RATE = 0
+    CONSTANT REFUND_RATE_50 = 50
+    CONSTANT REFUND_RATE_75 = 75
+    CONSTANT FULL_REFUND_RATE = 100
+
+    INPUT Booking_Value
+
+    IF Booking_Value < MIN_BOOKING_VALUE OR Booking_Value > MAX_BOOKING_VALUE THEN
+
+        OUTPUT "INVALID INPUT!"
+        OUTPUT "Booking value must be a whole number"
+        OUTPUT "from UGX 100,000 to UGX 20,000,000."
+        OUTPUT "No receipt will be printed."
+
+        END
+
+    END IF
+
+    INPUT Days_Before_Event
+
+    IF Days_Before_Event < MIN_DAYS OR Days_Before_Event > MAX_DAYS THEN
+
+        OUTPUT "INVALID INPUT!"
+        OUTPUT "Days before the event must be a whole number"
+        OUTPUT "from 0 to 365 days."
+        OUTPUT "No receipt will be printed."
+
+        END
+
+    END IF
+
+    Deposit = Booking_Value * DEPOSIT_RATE / 100
+
+    IF Days_Before_Event >= 0 AND Days_Before_Event <= 6 THEN
+
+        Refund_Percentage = NO_REFUND_RATE
+
+    ELSE IF Days_Before_Event >= 7 AND Days_Before_Event <= 29 THEN
+
+        Refund_Percentage = REFUND_RATE_50
+
+    ELSE IF Days_Before_Event >= 30 AND Days_Before_Event <= 59 THEN
+
+        Refund_Percentage = REFUND_RATE_75
+
+    ELSE
+
+        Refund_Percentage = FULL_REFUND_RATE
+
+    END IF
+
+    Refund_Amount = Deposit * Refund_Percentage / 100
+
+    Amount_Kept = Deposit - Refund_Amount
+
+    OUTPUT "=========================================="
+    OUTPUT "          CANCELLATION RECEIPT"
+    OUTPUT "=========================================="
+
+    OUTPUT "Booking Value (UGX): ", Booking_Value
+    OUTPUT "Deposit Rate: ", DEPOSIT_RATE, "%"
+    OUTPUT "Deposit Paid (UGX): ", Deposit
+
+    OUTPUT "Days Before Event: ", Days_Before_Event
+    OUTPUT "Refund Percentage: ", Refund_Percentage, "%"
+    OUTPUT "Refund Amount (UGX): ", Refund_Amount
+
+    OUTPUT "------------------------------------------"
+    OUTPUT "Amount Kept by Company (UGX): ", Amount_Kept
+    OUTPUT "=========================================="
+    OUTPUT "Thank you for using our services."
+    OUTPUT "=========================================="
+
+END
+
+==================================================
+
+END OF PSEUDOCODE
