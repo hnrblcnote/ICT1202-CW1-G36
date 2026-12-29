@@ -1,0 +1,2 @@
+KAWUMA ARNOLD MALE VU-DIT-2607-2010-DAY - Coder 1
+I wrote the main structure of the C program, including the program header, input prompts and input validation to reject impossible values without crashing. I committed my .c file changes to the repository and worked with Coder 2 to make sure the program compiled with GCC without errors.
