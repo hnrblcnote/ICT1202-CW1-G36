@@ -1,0 +1,2 @@
+[ATUHAIRE BRIGHT - VU-BSF-2607-4656-DAY.] - Pseudocode Writer
+I wrote the pseudocode for the whole program based on the IPO table. I showed the sequence of steps, input validation, decisions / loops, calculations and output formatting in plain English so that the coders could translate it directly into C.

@@ -1,0 +1,2 @@
+ [MUZIRA ABUDALLAH VU-BIT-2607-5198-DAY.] - Tester
+I tested the program using every row of the test-data sheet, including boundary values and each member's personal test row. I compared the actual output with the expected output, reported errors to the coders for correction, re-tested after corrections, and saved the test screenshots in the screenshots folder.

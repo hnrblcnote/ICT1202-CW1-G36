@@ -1,0 +1,2 @@
+[NEGESA GRACE FAITH- VU-BAE-2607-4380-DAY.] - Problem Analyst
+I studied our claimed case and version from the registry and identified the client's problem and rules. I prepared the Input-Process-Output (IPO) table, listed all inputs, calculations, decisions and outputs, and clarified the rates and limits from the test-data sheet for the group.
