@@ -1,2 +1,0 @@
-[MUTABAZI PATRICK TANAZ - VU-BBC-2607-1656-DAY.] - Coder 2
-I wrote the processing part of the C program, including the calculations and decision / loop logic for our version's rules, and the formatted output / receipt / report. I added meaningful variable names and comments, and helped debug errors found during testing.
