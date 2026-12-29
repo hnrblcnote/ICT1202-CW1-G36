@@ -1,0 +1,39 @@
+LIST OF RULES
+Case 36, Version F: Event and Venue Hire
+Client: A small events company
+Rule: Deposit and cancellation refund by days-before-the-event band
+
+INPUT RULES
+1. Ask for the inputs in this order:
+   a. Booking value (UGX)
+   b. Days before the event (days)
+
+2. Booking value is valid only from 100,000 to 20,000,000 UGX.
+   Anything outside this range is impossible input.
+
+3. Days before the event is valid only from 0 to 365 days.
+   Anything outside this range is impossible input.
+
+DEPOSIT RULE
+4. The deposit paid when booking is 30% of the booking value.
+   Deposit = 30% x Booking value
+
+REFUND RULES
+5. The refund depends on how many days before the event the booking was cancelled:
+   a. Cancelled 0 to 6 days before: Refund 0% of the deposit
+   b. Cancelled 7 to 29 days before: Refund 50% of the deposit
+   c. Cancelled 30 to 59 days before: Refund 75% of the deposit
+   d. Cancelled 60 to 365 days before: Refund 100% of the deposit
+
+6. Refund = Refund percentage x Deposit
+
+7. The amount kept by the company is what remains of the deposit after the refund.
+   Kept by the company = Deposit - Refund
+
+CONSTANT RULE
+8. Store each rate and limit as a named constant in the program:
+   - Deposit rate: 30%
+   - Refund rates: 0%, 50%, 75%, 100%
+   - Booking value limits: 100,000 and 20,000,000
+   - Days limits: 0 and 365
+   - Day band limits: 6, 29, and 59

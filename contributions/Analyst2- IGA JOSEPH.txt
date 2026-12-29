@@ -1,0 +1,10 @@
+CONTRIBUTION STATEMENT
+
+Name: [IGA JOSEPH]
+Reg No: [VU-BSF-2607-1848-DAY]
+Group: G36
+Role: Problem Analyst
+
+I wrote the List of Rules for Case 36, Version F in analysis/rules.txt. I listed the inputs, valid ranges, 30% deposit rule, and the four refund bands.
+
+I also ran my personal test row [last digit] and committed my screenshot in tests.
