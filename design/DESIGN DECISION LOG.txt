@@ -1,0 +1,33 @@
+DESIGN DECISION LOG
+Group: G36
+Case 6, Version F: Deposit and Cancellation Refund
+
+Decision 1: How to store money amounts
+We chose: int, in whole shillings
+We also considered: float
+Why: UGX has no cents, and int avoids rounding errors on the slip. The refund percentage is calculated and then converted to a whole shilling amount for printing.
+
+Decision 2: How to choose the refund percentage
+We chose: an else-if ladder for the days-before-the-event bands
+We also considered: switch
+Why: The client's rules depend on ranges of days, for example more days before the event gives a higher refund. Switch only works well for fixed codes like 1, 2, 3, so it does not fit range bands.
+
+Decision 3: The order of checking the day bands
+We chose: check the bands in order from the highest refund band downwards
+We also considered: checking them in any order
+Why: If a wider range is checked before a narrower range, the narrower branch may never run and the customer would get the wrong refund. Checking in order makes every band reachable.
+
+Decision 4: How to handle impossible input
+We chose: reject negative deposit amounts and negative days with a clear message and stop safely
+We also considered: letting the program continue with the wrong values
+Why: A deposit or number of days cannot be negative in real life. Rejecting it prevents a wrong refund slip and shows the user what to correct, without the program crashing.
+
+Decision 5: What to print on the refund slip
+We chose: print the deposit paid, days before the event, refund percentage, refund amount, and amount retained separately
+We also considered: printing only the final refund amount
+Why: The client and customer argue about money, so showing each part of the calculation makes the slip clear and easy to check. Printing only the total would not explain how it was got.
+
+Decision 6: How to organise the calculations in the code
+We chose: calculate the refund percentage first, then calculate the refund amount and amount retained from it
+We also considered: repeating the percentage calculation in every branch
+Why: Calculating once avoids repeating code, reduces mistakes if a rate changes, and makes the program easier for the tester to follow and test.

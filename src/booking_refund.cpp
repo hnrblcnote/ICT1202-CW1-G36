@@ -1,5 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
+#include <string.h>
 
 int main()
 {
@@ -35,7 +36,29 @@ int main()
 
     int refund_percentage;
 
-    printf("\nEnter Booking Value (UGX): ");
+    /* Extension 1: Customer name */
+    char customer_name[100];
+
+    /* Extension 2: Cancellation reason */
+    char cancellation_reason[200];
+
+
+    printf("\nEnter Customer Name: ");
+    if (fgets(customer_name, sizeof(customer_name), stdin) == NULL)
+    {
+        printf("ERROR: Failed to read customer name.\n");
+        return 1;
+    }
+    /* Remove trailing newline from fgets */
+    customer_name[strcspn(customer_name, "\n")] = '\0';
+    if (strlen(customer_name) == 0)
+    {
+        printf("ERROR: Customer name cannot be empty.\n");
+        return 1;
+    }
+
+
+    printf("Enter Booking Value (UGX): ");
 
     if (scanf("%d", &booking_value) != 1)
     {
@@ -71,6 +94,23 @@ int main()
         return 1;
     }
 
+    /* Clear leftover newline from previous scanf before reading reason */
+    while (getchar() != '\n');
+
+    printf("Enter Cancellation Reason: ");
+    if (fgets(cancellation_reason, sizeof(cancellation_reason), stdin) == NULL)
+    {
+        printf("ERROR: Failed to read cancellation reason.\n");
+        return 1;
+    }
+    cancellation_reason[strcspn(cancellation_reason, "\n")] = '\0';
+    if (strlen(cancellation_reason) == 0)
+    {
+        printf("ERROR: Cancellation reason cannot be empty.\n");
+        return 1;
+    }
+
+
     deposit = booking_value * DEPOSIT_RATE;
 
 
@@ -105,6 +145,10 @@ int main()
     printf("============================================\n");
     printf("             CANCELLATION RECEIPT\n");
     printf("============================================\n");
+
+    printf("%-28s %s\n", "Customer Name", customer_name);
+    printf("%-28s %s\n", "Cancellation Reason", cancellation_reason);
+    printf("--------------------------------------------\n");
 
     printf("%-28s %15s\n", "DESCRIPTION", "AMOUNT (UGX)");
     printf("--------------------------------------------\n");

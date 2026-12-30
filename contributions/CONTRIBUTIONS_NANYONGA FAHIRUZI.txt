@@ -1,0 +1,2 @@
+ [NANYONGA FAHIRUZI-VU-BBC-2607-2133-DAY] - Documenter
+I wrote the README.txt with the group number, case and version, repository link, final commit ID, members' names, registration numbers and roles, our own extensions, and how to compile and run the program. I also compiled the DESIGN_DECISIONS.txt with at least five design decisions, the alternatives considered, and the reasons for our choices.
